@@ -1,11 +1,12 @@
 // ─────────────────────────────────────────────────────────────
 //  labs.js  (generated — do not edit by hand)
 //  Source: https://cyberdefenders.org/api/user/Afterguard/completed-challenges/
-//  Synced: 2026-12-01T01:22:40.340Z
-//  56 completed labs
+//  Synced: 2026-12-08T01:30:10.150Z
+//  57 completed labs
 // ─────────────────────────────────────────────────────────────
 
 window.CD_LABS = [
+    { name: "Velociraptor Hunt - Rewind", url: "https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Afterguard/velociraptor-hunt-rewind/", category: "Endpoint Forensics", difficulty: "Medium", completed: "2026-12-02" },
     { name: "GhostTunnel", url: "https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Afterguard/ghosttunnel/", category: "Endpoint Forensics", difficulty: "Medium", completed: "2026-11-24" },
     { name: "ActiveMQ - LockBit Ransomware", url: "https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Afterguard/activemq-lockbit-ransomware/", category: "Threat Hunting", difficulty: "Medium", completed: "2026-10-25" },
     { name: "NetSupport RAT - TA569", url: "https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Afterguard/netsupport-rat-ta569/", category: "Threat Hunting", difficulty: "Medium", completed: "2026-09-25" },
