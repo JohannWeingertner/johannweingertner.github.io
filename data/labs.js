@@ -1,11 +1,14 @@
 // ─────────────────────────────────────────────────────────────
 //  labs.js  (generated — do not edit by hand)
 //  Source: https://cyberdefenders.org/api/user/Afterguard/completed-challenges/
-//  Synced: 2026-12-08T01:30:10.150Z
-//  57 completed labs
+//  Synced: 2026-12-15T09:41:34.145Z
+//  60 completed labs
 // ─────────────────────────────────────────────────────────────
 
 window.CD_LABS = [
+    { name: "The Last One In - NemesIIS", url: "https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Afterguard/the-last-one-in-nemesiis/", category: "Endpoint Forensics", difficulty: "Easy", completed: "2026-12-15" },
+    { name: "GrabThePhisher", url: "https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Afterguard/grabthephisher/", category: "Threat Intel", difficulty: "Easy", completed: "2026-12-10" },
+    { name: "Cache This - ClickFix", url: "https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Afterguard/cache-this-clickfix/", category: "Endpoint Forensics", difficulty: "Easy", completed: "2026-12-09" },
     { name: "Velociraptor Hunt - Rewind", url: "https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Afterguard/velociraptor-hunt-rewind/", category: "Endpoint Forensics", difficulty: "Medium", completed: "2026-12-02" },
     { name: "GhostTunnel", url: "https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Afterguard/ghosttunnel/", category: "Endpoint Forensics", difficulty: "Medium", completed: "2026-11-24" },
     { name: "ActiveMQ - LockBit Ransomware", url: "https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Afterguard/activemq-lockbit-ransomware/", category: "Threat Hunting", difficulty: "Medium", completed: "2026-10-25" },
